@@ -22,7 +22,7 @@
   <a href="#run-it-locally-in-a-minute">Run it locally</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#what-we-promise-and-what-we-dont">What we promise</a> ·
-  <a href="#roadmap">Roadmap</a> ·
+  <a href="#project-status">Status</a> ·
   <a href="./CONTRIBUTING.md">Contributing</a>
 </p>
 
@@ -33,6 +33,8 @@
 </p>
 
 <p align="center"><sub>A real roast from the live site. Every struck phrase is a word-for-word quote from the post.</sub></p>
+
+> **Status: complete.** Plainspoke does what it set out to do, and no new features are planned. The code is MIT licensed: run it, fork it, or send a fix.
 
 ## Why this exists
 
@@ -51,12 +53,12 @@ Plainspoke goes the other way. It doesn't make up a better story for you. It fin
 | **Fix it** | Two or three questions, each tied to a vague phrase in your post (*"what did the team actually build?"*). The rewrite uses only your answers. |
 | **Source per sentence** | Every rewritten sentence shows the answer or saved fact it came from. A sentence with no source is marked *"check this"*. |
 | **Invented-number and name check** | A number or name in the rewrite that you never gave sends the draft back for another try. If it survives, it's flagged in red, never quietly kept. |
-| **Fact vault** | Your answers are kept as facts **in your browser** and reused in later posts, so you never answer the same question twice. You can export and import them as a file. |
+| **Fact vault** | Your answers are kept as facts and reused in later posts, so you never answer the same question twice. Signed out, they stay in your browser; signed in, they sync to your account. You can export and import them as a file. |
 | **Junk filter** | Gibberish, code, abuse or a lone emoji is turned away before anything is scored or sent to a model. |
 | **One post, three channels** | The rewrite is fitted to LinkedIn, X and Threads, each counted the way that network counts characters (X weights links and wide characters). |
 | **Share card** | Share your score on X or LinkedIn with a signed image card. |
 
-The hosted app is in a private beta: [join the waitlist](https://plainspoke.sujit.top) and we send invite codes by hand. Our server doesn't store your posts. They are sent to Google's Gemini API, and Google may keep them and use them to improve its products. If Gemini is busy, questions and rewrites go to Groq instead. Leave out anything confidential. [Pro](https://plainspoke.sujit.top/pricing) raises the daily fix limit for people who post every week.
+The [hosted app](https://plainspoke.sujit.top) is open to everyone. Marking a draft is free, and signing in with Google gives you 3 free rewrites. For signed-in users the server stores saved facts, the voice profile and the list of people they write for. Your posts are sent to Google's Gemini API, and Google may keep them and use them to improve its products. If Gemini is busy, questions and rewrites go to Groq instead. Leave out anything confidential. [Pro](https://plainspoke.sujit.top/pricing) raises the daily fix limit for people who post every week.
 
 ## How it works
 
@@ -68,7 +70,7 @@ flowchart LR
     S --> R[Red pen + roast]
     R --> Q[2–3 questions<br/>anchored to your words]
     Q --> A[Your answers]
-    V[(Fact vault<br/>in your browser)] --> W
+    V[(Fact vault)] --> W
     A --> V
     A --> W[Rewrite from your facts only]
     W --> C{Invented number<br/>and name check}
@@ -86,7 +88,7 @@ Plainspoke is designed so that a model's mistake can't reach your post silently:
 
 Plainspoke is honest by design, and that includes being honest about its limits.
 
-- ✅ We promise: every struck phrase is a quote from your post, every question is anchored to your text, numbers and names you never gave are flagged, each sentence shows its source, and your facts are saved only in your browser (a rewrite sends the ones it uses to the model).
+- ✅ We promise: every struck phrase is a quote from your post, every question is anchored to your text, numbers and names you never gave are flagged, each sentence shows its source, and a rewrite sends the model only the saved facts it uses.
 - ❌ We don't promise: the same score every time. A model reads the post, so a second reading can land a few points away; only the rule score in "Quick check only" mode is exactly repeatable.
 - ❌ We don't promise: that every invented *claim* is caught. The check catches numbers and names. A made-up claim in plain words, with no number or name in it, gets marked *"check this"* only when it has no source.
 - ❌ We don't promise that any post will go viral.
@@ -178,27 +180,15 @@ specs/                   Spec-driven feature work: spec → plan (ADRs) → task
 docs/                    Product specs, brand, research
 ```
 
-## Roadmap
+## Project status
 
-What is left before and after launch: [docs/ROADMAP.md](./docs/ROADMAP.md).
-
-Private beta: waitlist open, invites sent by hand.
-
-- [x] Specifics check, red pen and roast
-- [x] A model reads the post, with an honest "Quick check only" fallback ([spec 015](./specs/015-model-judge))
-- [x] Fix it: anchored questions and a rewrite from your answers
-- [x] Junk filter ([spec 002](./specs/002-junk-filter))
-- [x] Fact vault in the browser, with export and import ([spec 001](./specs/001-fact-vault))
-- [x] Source per sentence: every rewritten sentence shows the answer it came from, and unsourced claims are marked in red ([spec 003](./specs/003-source-per-sentence))
-- [x] Monday brief (Pro): three questions about your week, one post from your answers ([spec 004](./specs/004-monday-brief))
-
-**Coming next, open source:** `plainspoke-lint`, the specifics check as a CLI (`npx plainspoke-lint post.md`), a GitHub Action, and a README badge. **Not released yet.** Watch the repo to hear when it ships.
+Everything planned for the first version is built: the specifics check, red pen, guided rewrite, fact vault, source per sentence, Monday brief, accounts and Pro. The design history is in [specs/](./specs) and the final checklist in [docs/ROADMAP.md](./docs/ROADMAP.md).
 
 ## Contributing
 
 Bug reports, cliché suggestions for the lexicon and fixes are all welcome. The cheapest useful contribution is **a real post that got the wrong score**: [open an issue](https://github.com/Blacksujit/plainspoke/issues/new/choose) with the text and the score you expected.
 
-Before writing code, read [CONTRIBUTING.md](./CONTRIBUTING.md). Features go spec first, and small, tested PRs get merged fastest.
+Before writing code, read [CONTRIBUTING.md](./CONTRIBUTING.md). Small, tested fixes are welcome; for a new feature, a fork is the better home.
 
 ## License
 
