@@ -1,5 +1,7 @@
 # Plainspoke roadmap (one page)
 
+**Project marked complete on 2026-12-27. Open items below are not planned; this page is kept as a record.**
+
 Updated 2026-12-21. Feature freeze (founder, 2026-12-21): S3, then signed-in staging QA, then R, then S7.
 S5 and S6 wait until after launch; nothing else gets built. This is the only roadmap. Specs live in `specs/0NN-*`; this page says what
 is left and in what order. When an item ships, strike it and add the PR number.
