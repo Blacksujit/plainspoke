@@ -55,6 +55,12 @@ for (const context of ["production", "branch-deploy"]) {
     assert.equal(directive("script-src"), "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com");
     assert.equal(directive("connect-src"), "connect-src 'self' https://cloudflareinsights.com");
   });
+
+  test(`only the ProgrammerNeeds badge image comes from another site (${context})`, async () => {
+    const csp = (await headersFor(context)).get("content-security-policy-report-only") ?? "";
+    const imgSrc = csp.split(";").map((part) => part.trim()).find((part) => part.startsWith("img-src ")) ?? "";
+    assert.equal(imgSrc, "img-src 'self' data: blob: https://programmerneeds.com");
+  });
 }
 
 test("only staging is marked noindex", async () => {

@@ -9,7 +9,7 @@ export default function PrivacyPage() {
   const email = displayOrMissing(siteConfig.supportEmail, "NEXT_PUBLIC_SUPPORT_EMAIL");
 
   return (
-    <LegalPage title="Privacy Policy" updated="25 December 2026">
+    <LegalPage title="Privacy Policy" updated="31 December 2026">
       <p>
         This policy explains what {siteConfig.name} (run by {seller}) collects and why. We collect as little as we can
         and use it only to deliver what you ordered.
@@ -78,6 +78,10 @@ export default function PrivacyPage() {
         <li>
           Visit counts: Cloudflare Web Analytics counts page visits on our own domain without cookies. It never sees
           what you type.
+        </li>
+        <li>
+          Footer badge: the ProgrammerNeeds badge at the bottom of our pages is loaded from programmerneeds.com, so
+          ProgrammerNeeds sees your internet address and browser, as any website does. It never sees what you type.
         </li>
         <li>
           Waitlist: your email and note are stored in a Supabase database that only our server can read. We don&apos;t
