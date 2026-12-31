@@ -1,11 +1,7 @@
 <p align="center">
   <a href="https://plainspoke.sujit.top">
-    <img src="./docs/images/plainspoke-banner.png" alt="Plainspoke: say it plain. Posts that sound like you, not like AI." width="100%" />
+    <img src="./docs/brand/logo/plainspoke-hero.png" alt="On a ruled sheet, a filler line is struck through in red, and the red bird has just written Plainspoke with its pen-nib beak. Below it: Say it plain. Posts that sound like you, not like AI." width="100%" />
   </a>
-</p>
-
-<p align="center">
-  <img src="./docs/brand/logo/plainspoke-icon.svg" alt="The Plainspoke bird: a round red bird with a pen-nib beak and a quill crest" width="96" height="96" />
 </p>
 
 <p align="center">
