@@ -80,7 +80,7 @@ export default function PrivacyPage() {
           what you type.
         </li>
         <li>
-          Footer badge: the ProgrammerNeeds badge at the bottom of our pages is loaded from programmerneeds.com, so
+          ProgrammerNeeds badge: the badge at the top and bottom of our pages is loaded from programmerneeds.com, so
           ProgrammerNeeds sees your internet address and browser, as any website does. It never sees what you type.
         </li>
         <li>

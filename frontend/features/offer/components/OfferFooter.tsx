@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { JOURNEY_COLUMN } from "@/features/layout/styles";
+import { ProgrammerNeedsBadge } from "@/features/offer/components/ProgrammerNeedsBadge";
 import { siteConfig } from "@/lib/config/site";
 
 const links: { href: string; label: string }[] = [
@@ -8,15 +9,6 @@ const links: { href: string; label: string }[] = [
   { href: "/legal/refund", label: "Cancellation" },
   { href: "/contact", label: "Contact" },
 ];
-
-/** ProgrammerNeeds' own badge snippet for our listing (spec 051). */
-const BADGE = {
-  href: "https://programmerneeds.com/tools/plainspoke?utm_source=maker-site&utm_medium=badge&utm_campaign=plainspoke",
-  src: "https://programmerneeds.com/api/badge/plainspoke?v=10",
-  alt: "Find Plainspoke on ProgrammerNeeds",
-  width: 220,
-  height: 54,
-} as const;
 
 export function OfferFooter() {
   return (
@@ -33,11 +25,7 @@ export function OfferFooter() {
               </Link>
             ))}
           </nav>
-          <a href={BADGE.href} target="_blank" rel="noopener" className="inline-flex w-fit">
-            {/* The badge is drawn by ProgrammerNeeds; next/image would only proxy it. */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={BADGE.src} alt={BADGE.alt} width={BADGE.width} height={BADGE.height} />
-          </a>
+          <ProgrammerNeedsBadge className="inline-flex" />
         </div>
       </div>
     </footer>
