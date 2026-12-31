@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://plainspoke.sujit.top">
-    <img src="./docs/images/plainspoke-banner.png" alt="Plainspoke: say it plain. Posts that sound like you, not like AI." width="100%" />
+    <img src="./docs/brand/logo/plainspoke-hero.png" alt="On a ruled sheet, a filler line is struck through in red, and the round red bird has just written Plainspoke with its pen-nib beak. Below it: Say it plain. Posts that sound like you, not like AI." width="100%" />
   </a>
 </p>
 
@@ -33,6 +33,14 @@
 </p>
 
 <p align="center"><sub>A real roast from the live site. Every struck phrase is a word-for-word quote from the post.</sub></p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ivced7HHxKI">
+    <img src="./docs/images/plainspoke-demo.gif" alt="The Plainspoke bird strikes the filler out of a draft, circles the one real fact, writes: Only you could write this, then signs Plainspoke. Say it plain." width="90%" />
+  </a>
+</p>
+
+<p align="center"><sub>From the <a href="https://www.youtube.com/watch?v=ivced7HHxKI">52-second launch video</a>. Click the clip to watch it with sound.</sub></p>
 
 > **Status: complete.** Plainspoke does what it set out to do, and no new features are planned. The code is MIT licensed: run it, fork it, or send a fix.
 
