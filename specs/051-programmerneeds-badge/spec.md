@@ -12,7 +12,8 @@
 - FR-003 The image keeps its width and height attributes, so the footer does not jump when it loads.
 - FR-004 The report-only CSP allows the image from `https://programmerneeds.com` and nothing wider.
 - FR-005 The privacy page says the footer badge is loaded from ProgrammerNeeds.
-- FR-006 (2026-12-31) The header also shows the badge, at 36px high, 16px after the wordmark, from `md` (768px) up.
+- FR-006 (2026-12-31) The header also shows the badge, at 36px high, first in the header links (before Pricing, or
+  before Home once signed in) at the links' own gap, from `md` (768px) up.
   Phones have no room beside the header links, so there it stays in the footer only.
 
 ## Design
