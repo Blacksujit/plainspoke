@@ -1,16 +1,15 @@
 #!/usr/bin/env bash
 # Deploys frontend/ to Fly.io on one Machine (spec 050). Extra arguments go to `fly deploy`.
-# Public build values come from frontend/.env.fly.local (NAME=value lines). Server secrets go in with `fly secrets`.
+# Public build values are in fly.toml; frontend/.env.fly.local (NAME=value lines) can override them. Server secrets go in with `fly secrets`.
 set -euo pipefail
 cd "$(dirname "$0")/../frontend"
 
+# The public values are in fly.toml's [build.args]; frontend/.env.fly.local, if present, overrides them.
 values=.env.fly.local
-[ -f "$values" ] || { echo "Missing frontend/$values: add NEXT_PUBLIC_SITE_URL and the other public values." >&2; exit 1; }
-grep -qE '^NEXT_PUBLIC_SITE_URL=https://' "$values" || { echo "NEXT_PUBLIC_SITE_URL in frontend/$values must be an https address." >&2; exit 1; }
 
 fly=$(command -v fly || command -v flyctl || echo "$HOME/.fly/bin/flyctl.exe")
 args=()
-while IFS= read -r line || [ -n "$line" ]; do
+[ -f "$values" ] && while IFS= read -r line || [ -n "$line" ]; do
   line=${line%$'\r'}
   case $line in
     '' | '#'*) ;;
