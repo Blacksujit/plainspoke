@@ -32,4 +32,8 @@ Out of scope (deliberately unchanged):
 ## 3. Open items for the founder
 - Domain: check `plainspoke.com` / `.app` / `.co` availability before buying.
 - Trademark: a web search (2026-12-05) found no product named Plainspoke; do a proper search (USPTO, India IP) before spending on the name.
-- Logo: wordmark only for now (Sofia Sans Extra Condensed, red-pen accent).
+- Logo: the bird (DESIGN.md "The bird"), drawn from the same shapes as `BirdArt.tsx` by `scripts/brand-logo.py`
+  (2026-12-31). `docs/brand/logo/plainspoke-bird.svg` is the bird standing, for light backgrounds;
+  `plainspoke-icon.svg` is the bird on a paper tile, for icons and dark backgrounds, also served as the site icon
+  (`frontend/app/icon.svg`, `favicon.ico`, `apple-icon.png`). The header keeps the wordmark alone: a second, still bird
+  there would break "one bird per screen".

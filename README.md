@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img src="./docs/brand/logo/plainspoke-icon.svg" alt="The Plainspoke bird: a round red bird with a pen-nib beak and a quill crest" width="96" height="96" />
+</p>
+
+<p align="center">
   <b>A red pen for LinkedIn and X posts.</b><br />
   Paste a post. Plainspoke marks the AI slop in red, asks what really happened,<br />
   and rewrites it with only your facts. No invented numbers. No fake stories.
@@ -33,6 +37,14 @@
 </p>
 
 <p align="center"><sub>A real roast from the live site. Every struck phrase is a word-for-word quote from the post.</sub></p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ivced7HHxKI">
+    <img src="./docs/images/plainspoke-demo.gif" alt="The Plainspoke bird strikes the filler out of a draft, circles the one real fact, writes: Only you could write this, then signs Plainspoke. Say it plain." width="90%" />
+  </a>
+</p>
+
+<p align="center"><sub>From the <a href="https://www.youtube.com/watch?v=ivced7HHxKI">52-second launch video</a>. Click the clip to watch it with sound.</sub></p>
 
 > **Status: complete.** Plainspoke does what it set out to do, and no new features are planned. The code is MIT licensed: run it, fork it, or send a fix.
 
