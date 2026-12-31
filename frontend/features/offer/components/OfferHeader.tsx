@@ -2,6 +2,7 @@ import { siteConfig } from "@/lib/config/site";
 import { BrandLink } from "@/features/auth/components/BrandLink";
 import { HeaderNav } from "@/features/auth/components/HeaderNav";
 import { JOURNEY_COLUMN } from "@/features/layout/styles";
+import { ProgrammerNeedsBadge } from "@/features/offer/components/ProgrammerNeedsBadge";
 import type { HeaderPlace } from "@/features/auth/headerItems";
 
 /** The same on every page (DESIGN.md "Layout"): 60px, on the shared column. Only the links differ. */
@@ -10,9 +11,13 @@ export function OfferHeader({ place = "app" }: { place?: HeaderPlace }) {
   return (
     <header className="relative z-20">
       <div className={`${JOURNEY_COLUMN} flex h-[60px] items-center justify-between`}>
-      <BrandLink>
-        <span className="font-hand inline-block -rotate-2 text-[26px] font-bold leading-none desk:text-[30px]">{siteConfig.name}</span>
-      </BrandLink>
+      <div className="flex items-center gap-4">
+        <BrandLink>
+          <span className="font-hand inline-block -rotate-2 text-[26px] font-bold leading-none desk:text-[30px]">{siteConfig.name}</span>
+        </BrandLink>
+        {/* Phones have no room beside the links; they get the badge in the footer (spec 051). */}
+        <ProgrammerNeedsBadge height={36} className="hidden md:inline-flex" />
+      </div>
       <HeaderNav showWaitlist={process.env.WAITLIST_ONLY === "true"} place={place} />
       </div>
     </header>

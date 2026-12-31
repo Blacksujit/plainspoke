@@ -12,8 +12,10 @@
 - FR-003 The image keeps its width and height attributes, so the footer does not jump when it loads.
 - FR-004 The report-only CSP allows the image from `https://programmerneeds.com` and nothing wider.
 - FR-005 The privacy page says the footer badge is loaded from ProgrammerNeeds.
+- FR-006 (2026-12-31) The header also shows the badge, at 36px high, 16px after the wordmark, from `md` (768px) up.
+  Phones have no room beside the header links, so there it stays in the footer only.
 
 ## Design
-`OfferFooter.tsx` owns the badge. The links and the badge share one wrapper, which is a column on narrow screens and a
+`ProgrammerNeedsBadge.tsx` owns the snippet; `OfferHeader.tsx` and `OfferFooter.tsx` place it. The links and the badge share one wrapper, which is a column on narrow screens and a
 row on `desk`, so the copyright line keeps the left side. The badge URL and image live in one `BADGE` constant there.
 A plain `<img>` is used on purpose: the badge is drawn by ProgrammerNeeds, so `next/image` would only proxy it.
