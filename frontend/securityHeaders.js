@@ -7,13 +7,13 @@
  * middleware and fully dynamic rendering. The browser only ever talks to this origin (fonts are self-hosted,
  * sign-in redirects through our own routes), so everything else is 'self'. The one exception is Cloudflare
  * Web Analytics: Cloudflare's proxy injects its beacon on production pages, which loads a script and posts
- * visit counts to Cloudflare.
+ * visit counts to Cloudflare. The footer also shows the ProgrammerNeeds badge image (spec 051).
  */
 const CSP_REPORT_ONLY = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob: https://programmerneeds.com",
   "font-src 'self'",
   "connect-src 'self' https://cloudflareinsights.com",
   "frame-ancestors 'none'",
