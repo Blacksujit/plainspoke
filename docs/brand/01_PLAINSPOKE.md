@@ -32,12 +32,13 @@ Out of scope (deliberately unchanged):
 ## 3. Open items for the founder
 - Domain: check `plainspoke.com` / `.app` / `.co` availability before buying.
 - Trademark: a web search (2026-12-05) found no product named Plainspoke; do a proper search (USPTO, India IP) before spending on the name.
-- Logo: the bird at work (2026-12-31). It bends down in its writing pose (`crouch` 1, as on the site) and its pen-nib
-  beak touches a ruled sheet, at the end of a red line that strikes out the filler. Drawn from the same shapes as
-  `BirdArt.tsx` by `scripts/brand-logo.py`:
-  - `docs/brand/logo/plainspoke-icon.svg`: the sheet as a rounded tile. Site icon (`frontend/app/icon.svg`,
+- Logo (2026-12-31): one picture of what Plainspoke does. The red bird bends to the page and its pen-nib beak ends a
+  red line that strikes out a grey line of filler. Flat shapes in the site's pen red, ink and wing red on paper, so it
+  still reads at 16px and on dark backgrounds (it carries its own paper tile). `scripts/brand-logo.py` writes:
+  - `docs/brand/logo/plainspoke-icon.svg`: the mark on a rounded paper tile. Site icon (`frontend/app/icon.svg`,
     `favicon.ico`, `apple-icon.png`) and avatars.
-  - `plainspoke-bird.svg`: the writing bird alone, nib tip on the baseline, to set beside written words.
-  - `plainspoke-hero.png`: the README cover. The bird has just written "Plainspoke" in red (Caveat), with
-    "Say it plain." in Anton under it.
+  - `plainspoke-icon-square.svg`: full bleed, for places that round corners themselves.
+  - `plainspoke-mark.svg`: the mark with no ground, for light pages.
+  - `plainspoke-bird.svg`: the bird without its line, to set at the end of a written word.
+  - `plainspoke-hero.png`: the README cover, the bird finishing the word "Plainspoke" (Caveat) over "Say it plain." (Anton).
   The header keeps the wordmark alone: a second, still bird there would break "one bird per screen".
