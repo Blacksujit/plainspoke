@@ -1,10 +1,19 @@
-# Fly.io app (spec 050). Deploy with scripts/fly-deploy.sh, which keeps it to one Machine.
+# Fly.io app (spec 050). Deploy with scripts/fly-deploy.sh, which keeps it to one Machine, or from the
+# Fly dashboard (the repo is attached with frontend/ as the working directory).
 app = "plainspoke"
 primary_region = "sin"
 
 [build.args]
   # The live site. For a test copy, use another Fly app and pass --build-arg CONTEXT=staging.
   CONTEXT = "production"
+  # Public values the browser sees, kept here so a deploy from the Fly dashboard (GitHub) builds the same site.
+  # They are all shown on the site already. Never put a server secret here: build arguments are readable in the image.
+  NEXT_PUBLIC_SITE_URL = "https://plainspoke.sujit.top"
+  NEXT_PUBLIC_SELLER_NAME = "Sujit Manojrao Nirmal"
+  NEXT_PUBLIC_SUPPORT_EMAIL = "nirmalsujit981@gmail.com"
+  NEXT_PUBLIC_SELLER_LOCATION = "India"
+  NEXT_PUBLIC_UPI_ID = "nirmalsujit861@ibl"
+  NEXT_PUBLIC_GUMROAD_PRO_URL = "https://nirmalsujit.gumroad.com/l/plainspoke-pro"
 
 [http_service]
   internal_port = 3000

@@ -23,8 +23,10 @@
 A forged `Host` only affects the sender: a browser always sends the real one, so the cross-site check on sync holds.
 
 The stage is set by the `CONTEXT` build argument in `fly.toml`: `production` since the move on 2026-12-25.
-Public `NEXT_PUBLIC_*` values and `WAITLIST_ONLY` are fixed at build time, so `scripts/fly-deploy.sh` passes them from
-`frontend/.env.fly.local` (not in git). Server secrets go in with `fly secrets`, never as build arguments.
+Public `NEXT_PUBLIC_*` values and `WAITLIST_ONLY` are fixed at build time. Since 2026-12-31 the public values live in
+`fly.toml`'s `[build.args]`, so the Fly dashboard can deploy from GitHub (repo attached, working directory `frontend`);
+`scripts/fly-deploy.sh` still lets `frontend/.env.fly.local` (not in git) override them. Server secrets go in with
+`fly secrets`, never as build arguments.
 
 ## Moving the domain (done 2026-12-25)
 To undo: point the proxied Cloudflare CNAME `plainspoke` back to `plainspoke.netlify.app` (now `ymk80k0.plainspoke.fly.dev`).
