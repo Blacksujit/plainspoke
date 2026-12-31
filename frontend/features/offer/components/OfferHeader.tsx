@@ -14,11 +14,15 @@ export function OfferHeader({ place = "app" }: { place?: HeaderPlace }) {
       <BrandLink>
         <span className="font-hand inline-block -rotate-2 text-[26px] font-bold leading-none desk:text-[30px]">{siteConfig.name}</span>
       </BrandLink>
-      {/* The badge leads the links, at the links' own gap. Phones have no room; they get it in the footer (spec 051). */}
+      {/* The badge leads the links, at the links' own gap, from md up (spec 051). */}
       <div className="flex items-center gap-6 desk:gap-8">
         <ProgrammerNeedsBadge height={36} className="hidden md:inline-flex" />
         <HeaderNav showWaitlist={process.env.WAITLIST_ONLY === "true"} place={place} />
       </div>
+      </div>
+      {/* Phones have no room beside the links, so the badge gets a slim strip under the 60px row instead. */}
+      <div className={`${JOURNEY_COLUMN} flex pb-3 md:hidden`}>
+        <ProgrammerNeedsBadge height={32} className="inline-flex" />
       </div>
     </header>
   );

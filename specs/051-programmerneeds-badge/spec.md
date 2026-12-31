@@ -20,3 +20,5 @@
 `ProgrammerNeedsBadge.tsx` owns the snippet; `OfferHeader.tsx` and `OfferFooter.tsx` place it. The links and the badge share one wrapper, which is a column on narrow screens and a
 row on `desk`, so the copyright line keeps the left side. The badge URL and image live in one `BADGE` constant there.
 A plain `<img>` is used on purpose: the badge is drawn by ProgrammerNeeds, so `next/image` would only proxy it.
+- FR-007 (2026-12-31) Below `md`, a slim strip under the 60px header row shows the badge at 32px high, left-aligned
+  on the page column, 12px above the page.
